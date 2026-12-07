@@ -25,6 +25,7 @@ The reference for the starter vault: what goes where, the note fields, and how a
   Resources/
     Resources.md             Index of the folder
     example-service-runbook.md
+    example-job.md           One note per recurring task
   Archive/                   Finished projects
 ```
 
@@ -42,6 +43,7 @@ The reference for the starter vault: what goes where, the note fields, and how a
 | How something works, or why it was decided | A note in the project folder, listed in its MOC |
 | A trap that will come up again | The project's gotchas note |
 | A machine, a service, a small project | One note in `Resources/`, listed in `Resources.md` |
+| A task you do again and again | A Job note: steps, quality checks, lessons. In the project folder or `Resources/` |
 | An idea you have not started | `Inbox/` |
 | A rule the AI must never forget | `CLAUDE.md` |
 | A password or key | Your password manager. The note gets the entry's name only |
@@ -85,9 +87,11 @@ The AI fills them in itself. `description`, `aliases`, `tags` and `created` are 
 - VAULT-INDEX has an optional Devices section for people who work on several machines.
 - The agent's identity is blank, not Jarvis.
 - You choose during setup whether the AI asks before it edits code. Vault notes, and pushing or installing work you approved, never need a second yes.
-- The starter vault is a folder you can copy, with an example project and an example runbook.
+- The starter vault is a folder you can copy, with an example project, runbook and Job. It replaces the original setup script.
 
-Two parts of the original work here unchanged: "Jobs", one master note per recurring task (section 4.7 of the [build script](../ai-memory-vault.md)), and the [`MEMORY.md` redirect](../templates/MEMORY.md), which points Claude Code's own memory at the vault.
+## Optional: one memory instead of two
+
+Claude Code also keeps its own memory, outside the vault. To point it at the vault, use [MEMORY.md](MEMORY.md); the file says where it goes.
 
 ## License
 

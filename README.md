@@ -36,12 +36,8 @@ In Obsidian, choose "Open folder as vault" and pick `~/Brain`. From then on, sta
 
 What goes where, the note fields and how a project folder grows: **[vault-schema](vault-schema/README.md)**.
 
-## Also in this repository
-
-- [ai-memory-vault.md](ai-memory-vault.md): the original guided setup. It also installs Obsidian, and builds a layout with numbered folders.
-- [templates/](templates): the original templates for that layout.
-- [TROUBLESHOOTING.md](TROUBLESHOOTING.md): vault location, backups, cloud sync.
+Something not working? See [TROUBLESHOOTING.md](TROUBLESHOOTING.md).
 
 ## License
 
-Based on [AI Memory Vault](https://github.com/jaredrhod/ai-memory-vault), Copyright (c) 2026 Jared Rhodenizer. Changed in this fork: this README and everything in `vault-schema/`. Both the original and this version are under [CC BY-SA 4.0](LICENSE): use it, also commercially, give credit, and share your version under the same license.
+Based on [AI Memory Vault](https://github.com/jaredrhod/ai-memory-vault), Copyright (c) 2026 Jared Rhodenizer. Changed in this fork: the layout, templates and texts were reworked, and the original setup script was removed. Both the original and this version are under [CC BY-SA 4.0](LICENSE): use it, also commercially, give credit, and share your version under the same license.

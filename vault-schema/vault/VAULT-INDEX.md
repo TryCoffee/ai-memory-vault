@@ -182,6 +182,13 @@ Every folder that holds substantial content (5+ notes, or a distinct area) gets 
 - **Add topic subfolders** when the MOC's list gets hard to scan (about 15 notes). The MOC stays at the top of the project folder with one heading per subfolder; subfolders do not get their own index.
 - **Source code stays out of the vault.** The MOC says where it lives.
 
+### Jobs (recurring tasks)
+
+A Job is one note that holds everything needed to do a recurring task my way: the steps, what "done right" means, and links to only the notes that task needs. Read the Job before doing the task. It lives in the project's folder, or in `Resources/` if it serves several projects; copy the shape from [[example-job]].
+
+- When I explain the same task a second time, offer to make it a Job.
+- When I correct the result, add the lesson to the Job in the same session.
+
 ### Active Priorities is a to-do list, not a log
 
 It sits at the vault root because it covers every project and every session reads it at startup.
