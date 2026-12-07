@@ -84,6 +84,7 @@ The AI fills them in itself. `description`, `aliases`, `tags` and `created` are 
 - Active Priorities has strict rules: short items, no history, closed items deleted, a size limit.
 - VAULT-INDEX has an optional Devices section for people who work on several machines.
 - The agent's identity is blank, not Jarvis.
+- You choose during setup whether the AI asks before it edits code. Vault notes, and pushing or installing work you approved, never need a second yes.
 - The starter vault is a folder you can copy, with an example project and an example runbook.
 
 Two parts of the original work here unchanged: "Jobs", one master note per recurring task (section 4.7 of the [build script](../ai-memory-vault.md)), and the [`MEMORY.md` redirect](../templates/MEMORY.md), which points Claude Code's own memory at the vault.
