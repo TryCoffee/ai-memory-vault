@@ -1,5 +1,7 @@
 # AI Memory Vault
 
+> **This is a fork.** It adds **[vault-schema/](vault-schema/README.md)**: a ready-to-copy vault layout with plain folder names, flat daily notes, project maps and a strict to-do note. Everything else here is [Jared Rhodenizer's original](https://github.com/jaredrhod/ai-memory-vault), unchanged.
+
 > **Never used Claude Code?** Start at [jaredrhod.com](https://jaredrhod.com): pick your situation and it routes you to the right path.
 
 **Runs on:** built and tested on Claude Code; any terminal AI that reads and writes files works with rough edges. The $20 Pro plan is enough.
