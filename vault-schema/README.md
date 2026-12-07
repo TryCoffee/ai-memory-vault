@@ -85,7 +85,7 @@ The AI fills them in itself. `description`, `aliases`, `tags` and `created` are 
 - Project indexes are named `<Project> MOC.md`, and there are rules for work logs, subfolders and note names.
 - Active Priorities has strict rules: short items, no history, closed items deleted, a size limit.
 - VAULT-INDEX has an optional Devices section for people who work on several machines.
-- The agent's identity is blank, not Jarvis.
+- The agent comes with a different personality: warm, direct, no filler, and it pushes back when you are about to make a mistake. You give it a name, and you can change the rest.
 - You choose during setup whether the AI asks before it edits code. Vault notes, and pushing or installing work you approved, never need a second yes.
 - The starter vault is a folder you can copy, with an example project, runbook and Job. It replaces the original setup script.
 
