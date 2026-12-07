@@ -1,26 +1,6 @@
 # Vault schema
 
-A ready-to-copy layout for an AI memory vault. It is a variant of [Jared Rhodenizer's AI Memory Vault](https://github.com/jaredrhod/ai-memory-vault), changed by daily use across several projects and machines. It holds structure, templates and rules only, no personal notes.
-
-Use this if you want the finished layout now. Use Jared's [build script](../ai-memory-vault.md) if you want a guided interview that also installs Obsidian.
-
-## Set it up
-
-You need [Obsidian](https://obsidian.md) and Claude Code. On Linux or macOS, with no `~/Brain` folder and no `~/my-agent/CLAUDE.md` yet:
-
-```sh
-git clone https://github.com/TryCoffee/ai-memory-vault.git
-cp -r ai-memory-vault/vault-schema/vault ~/Brain
-mkdir -p ~/my-agent
-cp ai-memory-vault/vault-schema/CLAUDE.md ~/my-agent/
-cd ~/my-agent
-claude "My vault is at ~/Brain. Interview me, then fill in CLAUDE.md here and VAULT-INDEX.md in the vault."
-```
-
-Then in Obsidian choose "Open folder as vault" and pick `~/Brain`. From then on, start `claude` in `~/my-agent`.
-
-> [!WARNING]
-> Fill in the copy, never the clone. A fork of a public repository is public, so a filled-in vault pushed there is visible to everyone. To back up your vault with git, use a separate private repository.
+The reference for the starter vault: what goes where, the note fields, and how a project grows. To set it up, follow the [main README](../README.md#set-up).
 
 ## The layout
 
@@ -106,8 +86,8 @@ The AI fills them in itself. `description`, `aliases`, `tags` and `created` are 
 - The agent's identity is blank, not Jarvis.
 - The starter vault is a folder you can copy, with an example project and an example runbook.
 
-Jared's "Jobs" (one master note per recurring task) work here unchanged: see section 4.7 of the [build script](../ai-memory-vault.md). His [`MEMORY.md` redirect](../templates/MEMORY.md) does too, if you want Claude Code's own memory to point at the vault.
+Two parts of the original work here unchanged: "Jobs", one master note per recurring task (section 4.7 of the [build script](../ai-memory-vault.md)), and the [`MEMORY.md` redirect](../templates/MEMORY.md), which points Claude Code's own memory at the vault.
 
 ## License
 
-Adapted from AI Memory Vault, copyright (c) 2026 Jared Rhodenizer, under [CC BY-SA 4.0](../LICENSE). This version is under the same license: use it, change it, credit him, and share your version the same way.
+Adapted from AI Memory Vault by Jared Rhodenizer, [CC BY-SA 4.0](../LICENSE). Credit and terms: [main README](../README.md#license).
