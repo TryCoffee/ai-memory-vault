@@ -91,7 +91,27 @@ The AI fills them in itself. `description`, `aliases`, `tags` and `created` are 
 
 ## Optional: one memory instead of two
 
-Claude Code also keeps its own memory, outside the vault. To point it at the vault, use [MEMORY.md](MEMORY.md); the file says where it goes.
+Claude Code also keeps its own memory, outside the vault: short notes it writes itself, with an index that loads in every session. Left alone, it grows into a second memory that you don't see in Obsidian and that is not backed up with your vault. Pick one:
+
+### Keep those notes, but inside the vault
+
+Create `~/my-agent/.claude/settings.json` with this, or add the line if the file exists:
+
+```json
+{
+  "autoMemoryDirectory": "~/Brain/Resources/Claude Memory"
+}
+```
+
+Start a new session in `~/my-agent` and tell your agent: "Your own memory is now in Resources/Claude Memory. Add it to the vault map and the Resources index."
+
+- If Claude Code has already saved notes, move them from `~/.claude/projects/<your working directory, with dashes for slashes>/memory/` into the new folder.
+- If you rename or move the folder, change the path in the setting too. Otherwise the notes stop loading.
+- The setting belongs to one computer. On a second one with the same vault, create the same file there.
+
+### Or switch them off with a pointer
+
+[MEMORY.md](MEMORY.md) replaces the index with one instruction: read the vault, write everything there. The file says where it goes.
 
 ## License
 

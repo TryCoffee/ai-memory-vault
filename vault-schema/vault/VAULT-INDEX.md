@@ -189,6 +189,14 @@ A Job is one note that holds everything needed to do a recurring task my way: th
 - When I explain the same task a second time, offer to make it a Job.
 - When I correct the result, add the lesson to the Job in the same session.
 
+### Claude Code's own memory
+
+If `Resources/Claude Memory/` exists, it is Claude Code's automatic memory, kept here by the `autoMemoryDirectory` setting in the working folder's `.claude/settings.json`. Its index is `MEMORY.md`.
+
+- **One short fact per note:** a trap, a correction, a standing rule. Anything longer goes in its normal place in the vault.
+- **These notes keep Claude Code's own frontmatter** (`name`, `description`, `metadata`), not the three fields used everywhere else.
+- **Don't rename or move the folder** without changing that setting in the same pass, or the memory stops loading.
+
 ### Active Priorities is a to-do list, not a log
 
 It sits at the vault root because it covers every project and every session reads it at startup.
